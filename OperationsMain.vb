@@ -2,7 +2,7 @@
     Public Shared Sub MenuDataStructurs()
         Do
             Console.Clear()
-            Console.WriteLine("Select a data struct:")
+            Console.WriteLine("Select a data struct::")
             Console.WriteLine($"1. Lists {vbCrLf}" &
                               $"2. Stacks {vbCrLf}" &
                               $"3. Queue {vbCrLf}" &
